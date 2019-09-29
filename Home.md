@@ -14,6 +14,7 @@ OPS_USER=youropensubtitlesusername
 OPS_PASS=youropensubtitlespassword
 OPS_UA=youropensubtitlesuseragent
 IMG_CL=yourimgurimageclient
+LOG_WEBHOOK_URL=yourwebhookurl
 ```
 * Run the bot
 
