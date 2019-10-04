@@ -15,6 +15,7 @@ OPS_PASS=youropensubtitlespassword
 OPS_UA=youropensubtitlesuseragent
 IMG_CL=yourimgurimageclient
 LOG_WEBHOOK_URL=yourwebhookurl
+GOOGLE_API_KEY=yourgoogleapikey
 ```
 * Run the bot
 
