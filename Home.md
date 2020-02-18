@@ -16,14 +16,13 @@ OPS_UA=youropensubtitlesuseragent
 IMG_CL=yourimgurimageclient
 LOG_WEBHOOK_URL=yourwebhookurl
 GOOGLE_API_KEY=yourgoogleapikey
+GITHUB_OAUTH_TOKEN=yourgithuboauthtoken
+WITAI_TOKEN=yourwitaitoken
 ```
 * Run the bot
 
 _Windows OS:_\
-`node index.js`\
-`nodemon index.js (monitors file changes)`\
-`start.bat (lazy & monitors file changes)`
+`start.bat (monitors file changes)`
 
 _Linux/Mac OS_\
-`node index.js`\
-`nodemon index.js (monitors file changes)`
+`./start.sh (monitors file changes)`
