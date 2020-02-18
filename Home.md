@@ -4,6 +4,8 @@
 * Clone the repo and install the dependencies
 ```
 git clone https://github.com/adrifcastr/Gideon.git
+[Windows] npm install --global --production windows-build-tools
+[Linux/Mac OS] sudo apt-get install gcc
 npm install
 npm install -g nodemon
 ```
